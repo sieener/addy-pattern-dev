@@ -1,5 +1,5 @@
 ---
-name: state-management
+name: vue-state-management
 description: Teaches Vue state management with stores, Pinia, and the Composition API. Use when you need to share and synchronize state across multiple components beyond what props and events can handle.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "components"
+  - "vue-composables"
+  - "vue-components"
 ---
 
 # State Management

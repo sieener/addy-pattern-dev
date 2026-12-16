@@ -1,5 +1,5 @@
 ---
-name: render-functions
+name: vue-render-functions
 description: Teaches Vue render functions and JSX for programmatic template creation. Use when templates are too limiting and you need the full power of JavaScript to construct component output dynamically.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "components"
+  - "vue-composables"
+  - "vue-components"
 ---
 
 # Render Functions

@@ -1,5 +1,5 @@
 ---
-name: composables
+name: vue-composables
 description: Teaches Vue composables for reusable stateful logic with the Composition API. Use when extracting shared reactive state, side effects, or computed logic that multiple components need.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "components"
-  - "script-setup"
+  - "vue-components"
+  - "vue-script-setup"
 ---
 
 # Composables

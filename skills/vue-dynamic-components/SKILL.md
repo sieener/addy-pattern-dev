@@ -1,5 +1,5 @@
 ---
-name: dynamic-components
+name: vue-dynamic-components
 description: Teaches dynamic component switching with Vue's <component> element. Use when you need to render different components conditionally based on runtime state using the is attribute.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "components"
+  - "vue-composables"
+  - "vue-components"
 ---
 
 # Dynamic Components

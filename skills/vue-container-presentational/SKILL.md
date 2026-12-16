@@ -1,5 +1,5 @@
 ---
-name: container-presentational
+name: vue-container-presentational
 description: Teaches the container/presentational pattern for Vue components. Use when you want to separate data fetching and business logic from presentation for better testability and reuse.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "components"
+  - "vue-composables"
+  - "vue-components"
 ---
 
 # Container/Presentational Pattern

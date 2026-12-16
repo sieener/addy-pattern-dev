@@ -1,5 +1,5 @@
 ---
-name: components
+name: vue-components
 description: Teaches Vue component fundamentals including markup, logic, and styles. Use when building or structuring Vue single-file components as the foundational building blocks of your application.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "script-setup"
+  - "vue-composables"
+  - "vue-script-setup"
 ---
 
 # Components

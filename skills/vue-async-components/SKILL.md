@@ -1,5 +1,5 @@
 ---
-name: async-components
+name: vue-async-components
 description: Teaches async component loading in Vue for performance optimization. Use when you have heavy components that aren't needed on initial render and can be loaded on demand.
 paths:
   - "**/*.vue"
@@ -8,8 +8,8 @@ metadata:
   author: patterns.dev
   version: "1.1"
 related_skills:
-  - "composables"
-  - "components"
+  - "vue-composables"
+  - "vue-components"
 ---
 
 # Async Components
