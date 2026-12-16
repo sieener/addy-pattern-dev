@@ -1,5 +1,40 @@
 ![Patterns.dev Skills](https://res.cloudinary.com/ddxwdqwkr/image/upload/v1770936713/patterns.dev/patterns-cover.webp)
 
+## This fork
+
+`sieener/pattern-dev` is a fork of [PatternsDev/skills](https://github.com/PatternsDev/skills) (taken at `48bf58a`), packaged as one plugin for Claude Code, Codex, Pi and Antigravity.
+
+What changed from upstream:
+
+- **Prefixes.** Each skill's folder and `name` start with its framework: `js-`, `react-` or `vue-`. A name that already started with it keeps it (`react-2026`, `js-performance-patterns`). Every mention was updated: `related_skills`, links, the READMEs and `KEY-DIFFS.md`. The `patterns.dev/...` URLs in each skill's Source list are external and unchanged.
+- **Layout.** All 58 skills live in `skills/<name>/SKILL.md`. The framework folders keep only their `README.md` index.
+- **Two long skills split.** `js-third-party` and `react-render-optimization` moved their last sections, unchanged, to `references/` files, so each `SKILL.md` stays under the 24000 bytes Antigravity loads.
+- **LICENSE.** MIT, credited to patterns.dev, as each skill's header already says. Upstream has none.
+- **Manifests.** `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `package.json` and `.antigravity-plugin/plugin.json`.
+
+Install it (release tag `pattern-dev--v1.0.0-sieener.1`):
+
+| CLI | Command |
+|-----|---------|
+| Claude Code | `claude plugin marketplace add sieener/pattern-dev` then `claude plugin install pattern-dev@sieener-pattern-dev` |
+| Codex | `codex plugin marketplace add sieener/pattern-dev` then `codex plugin add pattern-dev@sieener-pattern-dev` |
+| Pi | `pi install git:github.com/sieener/pattern-dev` |
+| Antigravity | `agy plugin install https://github.com/sieener/pattern-dev` |
+
+To pin the release, use `sieener/pattern-dev#pattern-dev--v1.0.0-sieener.1` for Claude, `--ref pattern-dev--v1.0.0-sieener.1` for Codex, `git:github.com/sieener/pattern-dev@pattern-dev--v1.0.0-sieener.1` for Pi, and `https://github.com/sieener/pattern-dev/tree/pattern-dev--v1.0.0-sieener.1` for Antigravity.
+
+Portable-plugin support:
+
+| Feature | Claude Code | Codex | Pi | Antigravity |
+|---------|-------------|-------|----|-------------|
+| Skills (58) | yes | yes | yes | yes |
+| Commands on PATH | none shipped | none shipped | none shipped | none shipped |
+| Hooks | none shipped | none shipped | none shipped | none shipped |
+| MCP servers | none shipped | none shipped | none shipped | none shipped |
+| Agents | none shipped | none shipped | none shipped | none shipped |
+
+Skills only: the plugin has no commands, hooks, MCP servers or agents, so no CLI has a gap. The `paths` field in each skill's header is read by Claude Code only; the other CLIs list those skills always.
+
 # Patterns.dev Skills
 
 [Agent Skills](https://agentskills.io) for JavaScript, React, and Vue development. From [patterns.dev](https://patterns.dev).
