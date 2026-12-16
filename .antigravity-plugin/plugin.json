@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "addy-pattern-dev",
   "displayName": "patterns.dev skills (sieener)",
-  "version": "1.0.0-sieener.1",
+  "version": "1.0.0-sieener.2",
   "description": "58 patterns.dev skills for JavaScript, React and Vue.",
   "author": {
     "name": "patterns.dev",

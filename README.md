@@ -12,7 +12,7 @@ What changed from upstream:
 - **LICENSE.** MIT, credited to patterns.dev, as each skill's header already says. Upstream has none.
 - **Manifests.** `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `package.json` and `.antigravity-plugin/plugin.json`.
 
-Install it (release tag `addy-pattern-dev--v1.0.0-sieener.1`):
+Install it (release tag `addy-pattern-dev--v1.0.0-sieener.2`):
 
 | CLI | Command |
 |-----|---------|
@@ -21,7 +21,7 @@ Install it (release tag `addy-pattern-dev--v1.0.0-sieener.1`):
 | Pi | `pi install git:github.com/sieener/addy-pattern-dev` |
 | Antigravity | `agy plugin install https://github.com/sieener/addy-pattern-dev` |
 
-To pin the release, use `sieener/addy-pattern-dev#addy-pattern-dev--v1.0.0-sieener.1` for Claude, `--ref addy-pattern-dev--v1.0.0-sieener.1` for Codex, `git:github.com/sieener/addy-pattern-dev@addy-pattern-dev--v1.0.0-sieener.1` for Pi, and `https://github.com/sieener/addy-pattern-dev/tree/addy-pattern-dev--v1.0.0-sieener.1` for Antigravity.
+To pin the release, use `sieener/addy-pattern-dev#addy-pattern-dev--v1.0.0-sieener.2` for Claude, `--ref addy-pattern-dev--v1.0.0-sieener.2` for Codex, `git:github.com/sieener/addy-pattern-dev@addy-pattern-dev--v1.0.0-sieener.2` for Pi, and `https://github.com/sieener/addy-pattern-dev/tree/addy-pattern-dev--v1.0.0-sieener.2` for Antigravity.
 
 Portable-plugin support:
 
