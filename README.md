@@ -2,7 +2,7 @@
 
 ## This fork
 
-`sieener/pattern-dev` is a fork of [PatternsDev/skills](https://github.com/PatternsDev/skills) (taken at `48bf58a`), packaged as one plugin for Claude Code, Codex, Pi and Antigravity.
+`sieener/addy-pattern-dev` is a fork of [PatternsDev/skills](https://github.com/PatternsDev/skills) (taken at `48bf58a`), packaged as one plugin for Claude Code, Codex, Pi and Antigravity.
 
 What changed from upstream:
 
@@ -12,16 +12,16 @@ What changed from upstream:
 - **LICENSE.** MIT, credited to patterns.dev, as each skill's header already says. Upstream has none.
 - **Manifests.** `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `package.json` and `.antigravity-plugin/plugin.json`.
 
-Install it (release tag `pattern-dev--v1.0.0-sieener.1`):
+Install it (release tag `addy-pattern-dev--v1.0.0-sieener.1`):
 
 | CLI | Command |
 |-----|---------|
-| Claude Code | `claude plugin marketplace add sieener/pattern-dev` then `claude plugin install pattern-dev@sieener-pattern-dev` |
-| Codex | `codex plugin marketplace add sieener/pattern-dev` then `codex plugin add pattern-dev@sieener-pattern-dev` |
-| Pi | `pi install git:github.com/sieener/pattern-dev` |
-| Antigravity | `agy plugin install https://github.com/sieener/pattern-dev` |
+| Claude Code | `claude plugin marketplace add sieener/addy-pattern-dev` then `claude plugin install addy-pattern-dev@sieener-addy-pattern-dev` |
+| Codex | `codex plugin marketplace add sieener/addy-pattern-dev` then `codex plugin add addy-pattern-dev@sieener-addy-pattern-dev` |
+| Pi | `pi install git:github.com/sieener/addy-pattern-dev` |
+| Antigravity | `agy plugin install https://github.com/sieener/addy-pattern-dev` |
 
-To pin the release, use `sieener/pattern-dev#pattern-dev--v1.0.0-sieener.1` for Claude, `--ref pattern-dev--v1.0.0-sieener.1` for Codex, `git:github.com/sieener/pattern-dev@pattern-dev--v1.0.0-sieener.1` for Pi, and `https://github.com/sieener/pattern-dev/tree/pattern-dev--v1.0.0-sieener.1` for Antigravity.
+To pin the release, use `sieener/addy-pattern-dev#addy-pattern-dev--v1.0.0-sieener.1` for Claude, `--ref addy-pattern-dev--v1.0.0-sieener.1` for Codex, `git:github.com/sieener/addy-pattern-dev@addy-pattern-dev--v1.0.0-sieener.1` for Pi, and `https://github.com/sieener/addy-pattern-dev/tree/addy-pattern-dev--v1.0.0-sieener.1` for Antigravity.
 
 Portable-plugin support:
 
@@ -46,10 +46,10 @@ Skills only: the plugin has no commands, hooks, MCP servers or agents, so no CLI
 **By skill name** — install only the specific patterns you want:
 
 ```bash
-npx skills add sieener/pattern-dev --skill react-hooks-pattern
-npx skills add sieener/pattern-dev --skill js-singleton-pattern
-npx skills add sieener/pattern-dev --skill vue-composables
-npx skills add sieener/pattern-dev --skill react-ai-ui-patterns
+npx skills add sieener/addy-pattern-dev --skill react-hooks-pattern
+npx skills add sieener/addy-pattern-dev --skill js-singleton-pattern
+npx skills add sieener/addy-pattern-dev --skill vue-composables
+npx skills add sieener/addy-pattern-dev --skill react-ai-ui-patterns
 ```
 
 > Individual `--skill` values use the skill folder name (e.g. `react-hooks-pattern`, `react-ai-ui-patterns`), not the path (`skills/react-hooks-pattern`).
