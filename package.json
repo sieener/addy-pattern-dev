@@ -1,11 +1,11 @@
 {
-  "name": "pattern-dev",
-  "version": "1.0.0-sieener.1",
+  "name": "addy-pattern-dev",
+  "version": "1.0.0-sieener.2",
   "private": true,
   "description": "58 patterns.dev skills for JavaScript, React and Vue",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sieener/pattern-dev"
+    "url": "https://github.com/sieener/addy-pattern-dev"
   },
   "license": "MIT"
 }
