@@ -35,7 +35,7 @@ Read this file if you want to understand:
 - Bundle optimization uses Vite config, Rollup `manualChunks`, `vite-plugin-barrel`
 - Code splitting uses standard `React.lazy()` + `Suspense` rather than Next.js-specific APIs
 - SSR patterns are presented in ways that transfer across Vite SSR, Remix, and Next.js
-- There is a dedicated [`vite-bundle-optimization`](javascript/vite-bundle-optimization/SKILL.md) skill for Vite-specific configuration
+- There is a dedicated [`js-vite-bundle-optimization`](skills/js-vite-bundle-optimization/SKILL.md) skill for Vite-specific configuration
 - Most React patterns are written to remain useful regardless of meta-framework choice
 
 ## Content Coverage Comparison
@@ -44,22 +44,22 @@ Read this file if you want to understand:
 
 | Topic                      | Vercel Approach                                      | patterns.dev Approach                                                                                                                                                                                                                                                |
 | -------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Re-render optimization** | 12 individual rule files in `react-best-practices`   | Unified [`react-render-optimization`](react/react-render-optimization/SKILL.md) skill with multiple patterns                                                                                                                                                         |
-| **Composition patterns**   | Separate `composition-patterns` skill (8 rules)      | [`react-composition-2026`](react/react-composition-2026/SKILL.md) plus focused skills like [`compound-pattern`](react/compound-pattern/SKILL.md), [`render-props-pattern`](react/render-props-pattern/SKILL.md), and [`hooks-pattern`](react/hooks-pattern/SKILL.md) |
-| **Data fetching**          | Split across `async-*`, `server-*`, `client-*` rules | Unified [`react-data-fetching`](react/react-data-fetching/SKILL.md) skill covering client and server patterns                                                                                                                                                        |
-| **Bundle optimization**    | `bundle-*` rules (Next.js focus)                     | [`vite-bundle-optimization`](javascript/vite-bundle-optimization/SKILL.md) plus [`bundle-splitting`](javascript/bundle-splitting/SKILL.md), [`tree-shaking`](javascript/tree-shaking/SKILL.md), and [`dynamic-import`](javascript/dynamic-import/SKILL.md)           |
-| **JS performance**         | `js-*` rules (12 micro-patterns)                     | [`js-performance-patterns`](javascript/js-performance-patterns/SKILL.md)                                                                                                                                                                                             |
+| **Re-render optimization** | 12 individual rule files in `react-best-practices`   | Unified [`react-render-optimization`](skills/react-render-optimization/SKILL.md) skill with multiple patterns                                                                                                                                                         |
+| **Composition patterns**   | Separate `composition-patterns` skill (8 rules)      | [`react-composition-2026`](skills/react-composition-2026/SKILL.md) plus focused skills like [`react-compound-pattern`](skills/react-compound-pattern/SKILL.md), [`react-render-props-pattern`](skills/react-render-props-pattern/SKILL.md), and [`react-hooks-pattern`](skills/react-hooks-pattern/SKILL.md) |
+| **Data fetching**          | Split across `async-*`, `server-*`, `client-*` rules | Unified [`react-data-fetching`](skills/react-data-fetching/SKILL.md) skill covering client and server patterns                                                                                                                                                        |
+| **Bundle optimization**    | `bundle-*` rules (Next.js focus)                     | [`js-vite-bundle-optimization`](skills/js-vite-bundle-optimization/SKILL.md) plus [`js-bundle-splitting`](skills/js-bundle-splitting/SKILL.md), [`js-tree-shaking`](skills/js-tree-shaking/SKILL.md), and [`js-dynamic-import`](skills/js-dynamic-import/SKILL.md)           |
+| **JS performance**         | `js-*` rules (12 micro-patterns)                     | [`js-performance-patterns`](skills/js-performance-patterns/SKILL.md)                                                                                                                                                                                             |
 
 ### Areas Unique to patterns.dev
 
 | Skill                                          | Description                                                                                                                                                                                                                                                                                                                                                                          |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **JavaScript design and performance patterns** | Foundational patterns like Singleton, Observer, Proxy, Factory, Module, Command, Flyweight, Mediator, Mixin, Provider, Prototype, plus performance-focused skills such as [`loading-sequence`](javascript/loading-sequence/SKILL.md), [`preload`](javascript/preload/SKILL.md), [`prefetch`](javascript/prefetch/SKILL.md), and [`virtual-lists`](javascript/virtual-lists/SKILL.md) |
+| **JavaScript design and performance patterns** | Foundational patterns like Singleton, Observer, Proxy, Factory, Module, Command, Flyweight, Mediator, Mixin, Provider, Prototype, plus performance-focused skills such as [`js-loading-sequence`](skills/js-loading-sequence/SKILL.md), [`js-preload`](skills/js-preload/SKILL.md), [`js-prefetch`](skills/js-prefetch/SKILL.md), and [`js-virtual-lists`](skills/js-virtual-lists/SKILL.md) |
 | **Rendering strategy skills**                  | Dedicated React skills for CSR, SSR, SSG, ISR, Streaming SSR, Progressive Hydration, Selective Hydration, and React Server Components                                                                                                                                                                                                                                                |
 | **Vue.js skills**                              | Coverage for components, composables, script setup, state management, provide/inject, dynamic components, async components, render functions, renderless components, container/presentational, and data-provider patterns                                                                                                                                                            |
-| **AI UI patterns**                             | [`ai-ui-patterns`](react/ai-ui-patterns/SKILL.md) for interfaces such as chat, streaming, and AI-specific interaction flows                                                                                                                                                                                                                                                          |
-| **Modern React stack guidance**                | [`react-2026`](react/react-2026/SKILL.md) for ecosystem-level decisions across tooling, routing, state, and rendering                                                                                                                                                                                                                                                                |
-| **Additional web platform topics**             | Skills like [`islands-architecture`](javascript/islands-architecture/SKILL.md) and [`view-transitions`](javascript/view-transitions/SKILL.md) broaden scope beyond component patterns alone                                                                                                                                                                                          |
+| **AI UI patterns**                             | [`react-ai-ui-patterns`](skills/react-ai-ui-patterns/SKILL.md) for interfaces such as chat, streaming, and AI-specific interaction flows                                                                                                                                                                                                                                                          |
+| **Modern React stack guidance**                | [`react-2026`](skills/react-2026/SKILL.md) for ecosystem-level decisions across tooling, routing, state, and rendering                                                                                                                                                                                                                                                                |
+| **Additional web platform topics**             | Skills like [`js-islands-architecture`](skills/js-islands-architecture/SKILL.md) and [`js-view-transitions`](skills/js-view-transitions/SKILL.md) broaden scope beyond component patterns alone                                                                                                                                                                                          |
 
 ### Areas Unique to Vercel
 
@@ -74,7 +74,7 @@ Read this file if you want to understand:
 
 ### 1. Vite-First Bundle Optimization
 
-Vercel's bundle rules reference Next.js-specific APIs (`optimizePackageImports`, `next/dynamic`). This repo includes a dedicated [`vite-bundle-optimization`](javascript/vite-bundle-optimization/SKILL.md) skill covering:
+Vercel's bundle rules reference Next.js-specific APIs (`optimizePackageImports`, `next/dynamic`). This repo includes a dedicated [`js-vite-bundle-optimization`](skills/js-vite-bundle-optimization/SKILL.md) skill covering:
 
 - `vite-plugin-barrel` for barrel file transformation
 - Rollup `manualChunks` for vendor splitting
@@ -129,7 +129,7 @@ Vercel's composition skill focuses more narrowly on boolean prop elimination and
 
 ### 8. React 19 Coverage
 
-The [`react-2026`](react/react-2026/SKILL.md) and [`react-composition-2026`](react/react-composition-2026/SKILL.md) skills cover modern React APIs including:
+The [`react-2026`](skills/react-2026/SKILL.md) and [`react-composition-2026`](skills/react-composition-2026/SKILL.md) skills cover modern React APIs including:
 
 - `ref` as regular prop (no `forwardRef`)
 - `use()` for context and promises
