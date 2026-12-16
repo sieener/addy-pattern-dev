@@ -1,0 +1,11 @@
+{
+  "name": "pattern-dev",
+  "version": "1.0.0-sieener.1",
+  "private": true,
+  "description": "58 patterns.dev skills for JavaScript, React and Vue",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sieener/pattern-dev"
+  },
+  "license": "MIT"
+}
