@@ -1,5 +1,5 @@
 {
-  "name": "sieener-addy-pattern-dev",
+  "name": "sieener-addyosmani-pattern-dev",
   "owner": {
     "name": "patterns.dev",
     "url": "https://www.patterns.dev"
@@ -7,7 +7,7 @@
   "description": "patterns.dev's skills for JavaScript, React and Vue, as an installable plugin.",
   "plugins": [
     {
-      "name": "addy-pattern-dev",
+      "name": "addyosmani-pattern-dev",
       "source": "./",
       "description": "58 patterns.dev skills for JavaScript, React and Vue: design, performance and rendering patterns.",
       "category": "development",
