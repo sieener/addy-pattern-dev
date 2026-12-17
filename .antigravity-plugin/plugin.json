@@ -1,6 +1,6 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "addy-pattern-dev",
+  "name": "addyosmani-pattern-dev",
   "displayName": "patterns.dev skills (sieener)",
   "version": "1.0.0-sieener.2",
   "description": "58 patterns.dev skills for JavaScript, React and Vue.",
@@ -8,8 +8,8 @@
     "name": "patterns.dev",
     "url": "https://www.patterns.dev"
   },
-  "homepage": "https://github.com/sieener/addy-pattern-dev",
-  "repository": "https://github.com/sieener/addy-pattern-dev",
+  "homepage": "https://github.com/sieener/addyosmani-pattern-dev",
+  "repository": "https://github.com/sieener/addyosmani-pattern-dev",
   "license": "MIT",
   "skills": ["./skills"]
 }

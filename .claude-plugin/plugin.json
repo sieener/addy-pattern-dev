@@ -1,13 +1,13 @@
 {
-  "name": "addy-pattern-dev",
+  "name": "addyosmani-pattern-dev",
   "version": "1.0.0-sieener.2",
   "description": "58 patterns.dev skills for JavaScript, React and Vue: design, performance and rendering patterns, prefixed js-, react- and vue-.",
   "author": {
     "name": "patterns.dev",
     "url": "https://www.patterns.dev"
   },
-  "homepage": "https://github.com/sieener/addy-pattern-dev",
-  "repository": "https://github.com/sieener/addy-pattern-dev",
+  "homepage": "https://github.com/sieener/addyosmani-pattern-dev",
+  "repository": "https://github.com/sieener/addyosmani-pattern-dev",
   "license": "MIT",
   "keywords": ["patterns", "javascript", "react", "vue", "performance", "design-patterns"]
 }
